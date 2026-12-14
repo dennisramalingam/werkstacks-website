@@ -1,794 +1,194 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Werkstacks Solutions — Data Analytics</title>
-<meta name="description" content="Werkstacks turns scattered business data into dashboards and reporting your team actually uses. Start with a free data audit.">
+<title>WERKSTACKS | Packaging data review for California SB 54</title>
+<meta name="description" content="Compare packaging specifications with sample weights. Get an itemized component register, supplier questions and an evidence trail for California SB 54 reporting.">
 <link rel="canonical" href="https://www.werkstacks.com/">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
-<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Werkstacks Solutions">
-<meta property="og:title" content="Werkstacks Solutions — Data Analytics">
-<meta property="og:description" content="Werkstacks turns scattered business data into dashboards and reporting your team actually uses. Start with a free data audit.">
-<meta property="og:url" content="https://www.werkstacks.com/">
-<meta property="og:image" content="https://www.werkstacks.com/assets/social-share.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0B2033">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://www.werkstacks.com/#organization",
-      "name": "Werkstacks Solutions",
-      "alternateName": "Werkstacks",
-      "url": "https://www.werkstacks.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.werkstacks.com/assets/favicon-512.png",
-        "width": 512,
-        "height": 512
-      },
-      "image": "https://www.werkstacks.com/assets/social-share.png",
-      "description": "Werkstacks Solutions is a data analytics consultancy that turns scattered business data into dashboards, reporting and automation that operations and finance teams actually use.",
-      "telephone": "+1-786-824-6815",
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "United States"
-        },
-        {
-          "@type": "Country",
-          "name": "Germany"
-        },
-        {
-          "@type": "Place",
-          "name": "Europe"
-        }
-      ],
-      "knowsLanguage": [
-        "en",
-        "de"
-      ],
-      "sameAs": [
-        "https://www.upwork.com/agencies/2090887734364695543/"
-      ]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://www.werkstacks.com/#service",
-      "name": "Werkstacks Solutions",
-      "parentOrganization": {
-        "@id": "https://www.werkstacks.com/#organization"
-      },
-      "url": "https://www.werkstacks.com/",
-      "telephone": "+1-786-824-6815",
-      "priceRange": "$40-$120 per hour",
-      "serviceType": [
-        "Data analytics consulting",
-        "Power BI dashboard development",
-        "Excel and VBA automation",
-        "Python data automation",
-        "SQL and data modelling",
-        "KPI and process analysis",
-        "Management reporting"
-      ],
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "United States"
-        },
-        {
-          "@type": "Country",
-          "name": "Germany"
-        }
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Werkstacks services",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Free data audit",
-              "description": "A free, non-binding review that maps the data you already have and identifies what is fixable."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Dashboards and reporting",
-              "description": "Power BI and Excel dashboards built on a structured data model, with automated refresh."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Automation",
-              "description": "Excel/VBA and Python automation that removes manual reporting work."
-            }
-          }
-        ]
-      },
-      "sameAs": [
-        "https://www.upwork.com/agencies/2090887734364695543/"
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.werkstacks.com/#website",
-      "url": "https://www.werkstacks.com/",
-      "name": "Werkstacks Solutions",
-      "publisher": {
-        "@id": "https://www.werkstacks.com/#organization"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.werkstacks.com/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How does working with you actually work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A predictable path from first call to final delivery. We start with a discovery call to understand the problem, then run a free data audit where we map what you already have. You get a scoped proposal, then we build in short increments so you see progress early, and we hand over with documentation so your team can run it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does it cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We work hourly, and the rate ranges from $40 to $120 per hour depending on scope and the expertise the work needs. Every company has different needs, so we scope it together on the first call."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is the free data audit really free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, free and non-binding. We look at your data, tell you what is fixable and what it would take, and you decide whether to go further. No obligation either way."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is your expertise?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Data preparation and structuring, KPI and process analysis, dashboards in Power BI and Excel, Excel/VBA and Python automation, SQL and data modelling, and management reporting with concrete recommendations."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is our data safe?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We sign your NDA before any data is shared. Where possible we work on anonymized or sample data, and wherever your setup allows the data stays in your environment."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How quickly will you respond?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Within five days at the latest, usually much sooner."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where do you work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Mainly across the United States, and also in Germany and the rest of Europe. Remote by default, across both time zones, and we work in English and German."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is there a minimum project size?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. We deliberately start small: one report or one dashboard that proves the value, then expand from there."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can you work with the dashboards we already have?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Often the fastest win is fixing and automating what exists rather than rebuilding it."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
-<script src="./support.js"></script>
-</head>
-<body>
-<x-dc>
-<helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="icon" href="assets/favicon.svg">
+<meta name="referrer" content="no-referrer">
 <style>
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: #0B2033; font-family: 'Outfit', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
-  a { color: #F4F1EA; text-decoration: none; }
-  a:hover { color: #5B3DF5; }
-  section[id] { scroll-margin-top: 96px; }
-  @keyframes ws-marquee { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 28px)); } }
-</style>
-<script>window.OM_SCENES = '[{"name":"Scatter","dur":3,"desc":"Loose data sheets drift in chaos; the camera drifts across them"},{"name":"Engine","dur":3.2,"desc":"The sheets are pulled into the Werkstacks engine block and processed"},{"name":"Dashboard","dur":3,"desc":"Clean data chips fly out and assemble a live dashboard with growing bars"},{"name":"Success","dur":5.6,"desc":"A trophy rises, the headline assembles, and the camera pulls back over the whole journey","nat":2.8}]';</script>
-<script>window.OM_PLAYBACK = '{"mode":"loop"}';</script>
-<script src="./image-slot.js"></script>
-<script>window.TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
-  "accent": "#5B3DF5",
-  "showRail": true,
-  "motionEditor": true
-}/*EDITMODE-END*/;</script>
-</helmet>
-<div style="position: relative; background: #0B2033; min-height: 100vh;">
-
-  <div style="position: fixed; top: 0; left: 0; right: 0; z-index: 60;">
-  <div style="background: #5B3DF5; color: #F4F1EA; overflow: hidden; transition: max-height 0.3s ease, opacity 0.3s ease; max-height: {{ promoH }}px; opacity: {{ promoOpacity }};">
-    <div style="max-width: 1280px; margin: 0 auto; padding: 11px {{ gut }}px; display: flex; align-items: center; justify-content: space-between; gap: 24px; font-size: 15px;">
-      <div style="display: flex; align-items: center; gap: 14px; min-width: 0; flex-wrap: nowrap;">
-        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.16em; background: rgba(11,32,51,0.28); padding: 4px 9px; border-radius: 3px;">NEW</span>
-        <span style="display: {{ promoStaticDisplay }}; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Free data audit for new clients — we map your scattered data in 30 minutes.</span>
-        <div style="display: {{ promoMarqueeDisplay }}; flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%);">
-          <div style="display: flex; gap: 56px; width: max-content; animation: ws-marquee 17s linear infinite;">
-            <span style="font-weight: 500; white-space: nowrap;">Free data audit for new clients — we map your scattered data in 30 minutes.</span>
-            <span style="font-weight: 500; white-space: nowrap;">Free data audit for new clients — we map your scattered data in 30 minutes.</span>
-          </div>
-        </div>
-        <a href="#contact" style="display: {{ bookItDisplay }}; color: #F4F1EA; border-bottom: 1px solid rgba(244,241,234,0.5); padding-bottom: 1px; white-space: nowrap;">Book it</a>
-      </div>
-      <div style="display: {{ promoAsideDisplay }}; align-items: center; gap: 20px; white-space: nowrap;">
-        <a href="tel:+17868246815" style="color: #F4F1EA; font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.04em;">+1 (786) 824-6815</a>
-        <div style="display: flex; align-items: center; gap: 6px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.1em;">
-          <span style="color: #F4F1EA; font-weight: 600;">EN</span>
-          <span style="opacity: 0.45;">/</span>
-          <span title="German coming soon" style="opacity: 0.45; cursor: not-allowed;">DE</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <header style="position: relative; z-index: 50;">
-    <div style="position: absolute; inset: 0; background: rgba(11,32,51,0.92); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(244,241,234,0.10); transition: opacity 0.28s ease; opacity: {{ navBg }};"></div>
-    <div style="position: relative; max-width: 1280px; margin: 0 auto; padding: 0 {{ gut }}px; display: flex; align-items: center; justify-content: space-between; gap: 40px; transition: height 0.28s ease; height: {{ navH }}px;">
-      <a href="#top" style="display: flex; flex-direction: column; gap: 3px; transition: transform 0.28s ease; transform-origin: left center; transform: {{ markScale }};">
-        <span style="font-size: 25px; font-weight: 800; letter-spacing: -0.01em; color: #F4F1EA; line-height: 1;">WERKSTACKS</span>
-        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.44em; color: rgba(244,241,234,0.55); line-height: 1;">SOLUTIONS</span>
-      </a>
-      <nav style="display: {{ navDisplay }}; align-items: center; gap: 38px;">
-        <a href="#services" style="font-size: 16px; font-weight: 500; color: rgba(244,241,234,0.82); transition: color 0.18s ease;" style-hover="color: #F4F1EA;">Our Services</a>
-        <a href="#faq" style="font-size: 16px; font-weight: 500; color: rgba(244,241,234,0.82); transition: color 0.18s ease;" style-hover="color: #F4F1EA;">FAQ</a>
-        <a href="#news" style="font-size: 16px; font-weight: 500; color: rgba(244,241,234,0.82); transition: color 0.18s ease;" style-hover="color: #F4F1EA;">News</a>
-        <a href="#contact" style="background: #5B3DF5; color: #F4F1EA; font-size: 16px; font-weight: 600; padding: 13px 26px; border-radius: 999px; transition: background 0.18s ease, transform 0.18s ease;" style-hover="background: #6F55F7; transform: translateY(-1px);">Contact Us</a>
-      </nav>
-      <button type="button" onClick="{{ toggleMenu }}" style="display: {{ burgerDisplay }}; flex-direction: column; gap: 5px; background: none; border: 0; cursor: pointer; padding: 10px;">
-        <span style="width: 24px; height: 2px; background: #F4F1EA; display: block;"></span>
-        <span style="width: 24px; height: 2px; background: #F4F1EA; display: block;"></span>
-        <span style="width: 24px; height: 2px; background: #F4F1EA; display: block;"></span>
-      </button>
-    </div>
-    <div style="position: relative; z-index: 2; display: {{ menuDisplay }}; flex-direction: column; gap: 4px; background: #0B2033; border-bottom: 1px solid rgba(244,241,234,0.12); padding: 14px 32px 26px;">
-      <a href="#services" onClick="{{ goServices }}" style="font-size: 19px; font-weight: 500; color: #F4F1EA; padding: 13px 0;">Our Services</a>
-      <a href="#faq" onClick="{{ goFaq }}" style="font-size: 19px; font-weight: 500; color: #F4F1EA; padding: 13px 0;">FAQ</a>
-      <a href="#news" onClick="{{ goNews }}" style="font-size: 19px; font-weight: 500; color: #F4F1EA; padding: 13px 0;">News</a>
-      <a href="#contact" onClick="{{ goContact }}" style="margin-top: 10px; text-align: center; background: #5B3DF5; color: #F4F1EA; font-size: 17px; font-weight: 600; padding: 15px 26px; border-radius: 999px;">Contact Us</a>
-    </div>
-  </header>
-
-  </div>
-
-  <section id="top" style="position: relative;">
-    <x-import component-from-global-scope="WerkstacksHero" from="./animations-v3.jsx?v=3 ./tweaks-panel.jsx?v=3 ./banner-scene.jsx?v=3 ./hero-mount.jsx?v=3" hint-size="100%,760px"></x-import>
-  </section>
-
-  <section id="services" style="border-top: 1px solid rgba(244,241,234,0.10);">
-    <div style="max-width: 1280px; margin: 0 auto; padding: {{ secPad }}; display: grid; grid-template-columns: {{ secCols }}; gap: {{ secGap }}px; align-items: start;">
-
-      <div style="min-width: 0; display: flex; flex-direction: column; gap: 34px; position: {{ leftPos }}; top: 128px;">
-        <h2 style="margin: 0; font-size: clamp(34px, 4.4vw, 58px); line-height: 1.03; font-weight: 700; letter-spacing: -0.035em; color: #F4F1EA; text-wrap: pretty;">Most companies don't have a data problem. They have a <span style="color: #5B3DF5;">structure problem.</span></h2>
-        <div style="display: flex; flex-direction: column; gap: 22px; font-size: 19px; line-height: 1.62; color: rgba(244,241,234,0.72); max-width: 46ch; text-wrap: pretty;">
-          <p style="margin: 0;">Numbers spread across spreadsheets, reports rebuilt by hand every month, metrics nobody fully trusts. Werkstacks turns scattered business data into systems people actually use to make decisions.</p>
-          <p style="margin: 0;">Our work covers the full path from raw data to results: preparing and validating messy data, defining KPIs that reflect what your business needs to know, building dashboards in Power BI and Excel, and automating the reporting that used to eat hours every week. Because our background is in engineering, we read what the data reveals about the underlying workflow and come back with concrete improvements, not just charts.</p>
-        </div>
-
-        <div style="display: flex; flex-direction: column; gap: 14px; padding-top: 6px;">
-          <div style="display: flex; align-items: flex-start; gap: 14px;">
-            <span style="color: #5B3DF5; font-size: 18px; line-height: 1.5;">✓</span>
-            <span style="font-size: 18px; line-height: 1.5; color: rgba(244,241,234,0.9);">Hours back every week — reporting that runs itself</span>
-          </div>
-          <div style="display: flex; align-items: flex-start; gap: 14px;">
-            <span style="color: #5B3DF5; font-size: 18px; line-height: 1.5;">✓</span>
-            <span style="font-size: 18px; line-height: 1.5; color: rgba(244,241,234,0.9);">Numbers everyone trusts — one validated source</span>
-          </div>
-          <div style="display: flex; align-items: flex-start; gap: 14px;">
-            <span style="color: #5B3DF5; font-size: 18px; line-height: 1.5;">✓</span>
-            <span style="font-size: 18px; line-height: 1.5; color: rgba(244,241,234,0.9);">Decisions made in the meeting, not after it</span>
-          </div>
-        </div>
-
-        <div style="display: flex; align-items: center; gap: 16px; padding-top: 12px; border-top: 1px solid rgba(244,241,234,0.12);">
-          <img src="assets/founder.jpg" alt="Dennis Ramalingam" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover; margin-top: 20px; flex-shrink: 0;" />
-          <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 3px;">
-            <div style="font-size: 15px; font-weight: 600; color: #F4F1EA;">Dennis Ramalingam — Founder</div>
-            <div style="font-size: 13.5px; line-height: 1.45; color: rgba(244,241,234,0.5);">MBA Data-Driven Decision Making · B.Eng. Manufacturing &amp; Operations · 4+ yrs at Mercedes-Benz and Bosch</div>
-          </div>
-        </div>
-      </div>
-
-      <div style="min-width: 0; display: flex; flex-direction: column; gap: 16px;">
-        <sc-for list="{{ services }}" as="svc" hint-placeholder-count="3">
-          <div style="background: #FBFAF7; border-radius: 10px; overflow: hidden; transition: box-shadow 0.2s ease;">
-            <button type="button" onClick="{{ svc.toggle }}" style="width: 100%; background: none; border: 0; padding: 30px 34px; display: flex; align-items: center; justify-content: space-between; gap: 24px; cursor: pointer; text-align: left; font-family: inherit;">
-              <div style="display: flex; flex-direction: column; gap: 8px;">
-                <div style="font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: #0B2033;">{{ svc.title }}</div>
-              </div>
-              <div style="{{ svc.signStyle }}">{{ svc.sign }}</div>
-            </button>
-            <div style="{{ svc.panelStyle }}">
-              <div data-svc-panel="{{ svc.num }}" style="padding: 0 34px 32px; display: flex; flex-direction: column; gap: 18px;">
-                <p style="margin: 0; font-size: 17.5px; line-height: 1.6; color: rgba(11,32,51,0.72); max-width: 48ch; text-wrap: pretty;">{{ svc.desc }}</p>
-                <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 4px; border-top: 1px solid rgba(11,32,51,0.1);">
-                  <sc-for list="{{ svc.items }}" as="item" hint-placeholder-count="3">
-                    <div style="display: flex; align-items: flex-start; gap: 12px; padding-top: 8px;">
-                      <span style="width: 5px; height: 5px; border-radius: 50%; background: #5B3DF5; margin-top: 9px; flex-shrink: 0;"></span>
-                      <span style="font-size: 16.5px; line-height: 1.45; color: rgba(11,32,51,0.82);">{{ item }}</span>
-                    </div>
-                  </sc-for>
-                </div>
-              </div>
-            </div>
-          </div>
-        </sc-for>
-
-        <div style="margin-top: 26px; display: flex; flex-direction: column; gap: 18px;">
-          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.2em; color: rgba(244,241,234,0.45);">WE WORK IN</div>
-          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            <span style="font-size: 15px; color: rgba(244,241,234,0.85); border: 1px solid rgba(244,241,234,0.22); border-radius: 999px; padding: 8px 17px;">Power BI</span>
-            <span style="font-size: 15px; color: rgba(244,241,234,0.85); border: 1px solid rgba(244,241,234,0.22); border-radius: 999px; padding: 8px 17px;">Excel</span>
-            <span style="font-size: 15px; color: rgba(244,241,234,0.85); border: 1px solid rgba(244,241,234,0.22); border-radius: 999px; padding: 8px 17px;">SQL</span>
-            <span style="font-size: 15px; color: rgba(244,241,234,0.85); border: 1px solid rgba(244,241,234,0.22); border-radius: 999px; padding: 8px 17px;">Python</span>
-            <span style="font-size: 15px; color: rgba(244,241,234,0.85); border: 1px solid rgba(244,241,234,0.22); border-radius: 999px; padding: 8px 17px;">VBA</span>
-          </div>
-          <div style="font-size: 16px; line-height: 1.6; color: rgba(244,241,234,0.55); max-width: 52ch;">For e-commerce, startups, professional services, manufacturing and established operations alike.</div>
-        </div>
-
-        <a href="#contact" style="margin-top: 22px; align-self: flex-start; background: #5B3DF5; color: #F4F1EA; font-size: 17px; font-weight: 600; padding: 17px 34px; border-radius: 999px; transition: background 0.18s ease, transform 0.18s ease;" style-hover="background: #6F55F7; transform: translateY(-1px);">Start with a free data audit</a>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="faq" style="border-top: 1px solid rgba(244,241,234,0.10);">
-    <div style="max-width: 1000px; margin: 0 auto; padding: {{ faqPad }};">
-      <h2 style="margin: 0 0 18px; text-align: center; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.05; font-weight: 700; letter-spacing: -0.035em; color: #F4F1EA;">Frequently asked questions</h2>
-      <p style="margin: 0 auto 56px; max-width: 52ch; text-align: center; font-size: 18px; line-height: 1.6; color: rgba(244,241,234,0.6); text-wrap: pretty;">Everything clients usually ask before the first call.</p>
-
-      <div style="display: flex; flex-direction: column; gap: 12px;">
-        <sc-for list="{{ faqs }}" as="qa" hint-placeholder-count="10">
-          <div style="background: #FBFAF7; border-radius: 14px; overflow: hidden;">
-            <button type="button" onClick="{{ qa.toggle }}" style="width: 100%; background: none; border: 0; padding: 26px 30px; display: flex; align-items: center; gap: 22px; cursor: pointer; text-align: left; font-family: inherit;">
-              <span style="flex: 1; font-size: 19.5px; font-weight: 600; letter-spacing: -0.01em; color: #0B2033; line-height: 1.35;">{{ qa.q }}</span>
-              <span style="{{ qa.iconStyle }}">+</span>
-            </button>
-            <div style="{{ qa.panelStyle }}">
-              <div data-faq-panel="{{ qa.idx }}" style="padding: 0 30px 28px;">
-                <p style="margin: 0; font-size: 17.5px; line-height: 1.62; color: rgba(11,32,51,0.72); max-width: 64ch; text-wrap: pretty;">{{ qa.a }}</p>
-              </div>
-            </div>
-          </div>
-        </sc-for>
-      </div>
-
-      <div style="margin-top: 64px; display: flex; flex-direction: column; align-items: center; gap: 22px;">
-        <div style="font-size: 22px; font-weight: 600; color: #F4F1EA;">Still have questions?</div>
-        <a href="#contact" style="background: #5B3DF5; color: #F4F1EA; font-size: 17px; font-weight: 600; padding: 17px 34px; border-radius: 999px; transition: background 0.18s ease, transform 0.18s ease;" style-hover="background: #6F55F7; transform: translateY(-1px);">Reach out</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="news" style="border-top: 1px solid rgba(244,241,234,0.10);">
-    <div style="max-width: 1280px; margin: 0 auto; padding: {{ newsPad }};">
-
-      <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; flex-wrap: wrap; margin-bottom: 54px;">
-        <div style="display: flex; flex-direction: column; gap: 14px;">
-          <h2 style="margin: 0; font-size: clamp(32px, 4vw, 52px); line-height: 1.05; font-weight: 700; letter-spacing: -0.035em; color: #F4F1EA;">What we're watching</h2>
-        </div>
-        <a href="{{ newsPageHref }}" style="font-size: 16.5px; font-weight: 600; color: #5B3DF5; border-bottom: 1px solid rgba(91,61,245,0.45); padding-bottom: 2px;">Read the full briefs →</a>
-      </div>
-
-      <div style="display: grid; grid-template-columns: {{ newsCols }}; gap: {{ newsGap }}px;">
-        <sc-for list="{{ news }}" as="item" hint-placeholder-count="3">
-          <a href="{{ item.href }}" style="{{ item.cardStyle }}">
-            <div style="position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: rgba(244,241,234,0.05);">
-              <sc-if value="{{ item.hasImage }}">
-                <div role="img" aria-label="{{ item.headline }}" style="{{ item.imageStyle }}"></div>
-              </sc-if>
-              <sc-if value="{{ item.noImage }}">
-                <image-slot id="{{ item.slotId }}" shape="rect" placeholder="{{ item.slotHint }}"></image-slot>
-              </sc-if>
-            </div>
-            <div style="display: flex; align-items: center; gap: 12px; margin-top: 22px; flex-wrap: wrap;">
-              <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: rgba(244,241,234,0.4);">{{ item.week }}</span>
-            </div>
-            <h3 style="margin: 14px 0 0; font-size: 24px; line-height: 1.24; font-weight: 700; letter-spacing: -0.02em; color: {{ item.headlineColor }}; text-wrap: pretty;">{{ item.headline }}</h3>
-            <p style="margin: 14px 0 0; font-size: 17px; line-height: 1.58; color: {{ item.teaserColor }}; text-wrap: pretty;">{{ item.teaser }}</p>
-            <div style="margin-top: 18px; font-size: 13.5px; color: rgba(244,241,234,0.35);">{{ item.sources }}</div>
-            <span style="margin-top: 16px; font-size: 15.5px; font-weight: 600; color: #5B3DF5;">Read the full brief →</span>
-          </a>
-        </sc-for>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="contact" style="border-top: 1px solid rgba(244,241,234,0.10);">
-    <div style="max-width: 760px; margin: 0 auto; padding: {{ contactPad }};">
-      <h2 style="margin: 0; text-align: center; font-size: clamp(34px, 4.6vw, 58px); line-height: 1.04; font-weight: 700; letter-spacing: -0.035em; color: #F4F1EA;">Let's look at your data</h2>
-      <p style="margin: 22px auto 0; max-width: 48ch; text-align: center; font-size: 19px; line-height: 1.62; color: rgba(244,241,234,0.66); text-wrap: pretty;">Start with a free data audit. Thirty minutes, no obligation — we map what you already have and tell you what's fixable.</p>
-
-      <div style="{{ formWrapStyle }}">
-        <form action="https://formspree.io/f/xzepwygb" method="POST" onSubmit="{{ onSubmit }}" style="margin-top: 52px; display: flex; flex-direction: column; gap: 16px;">
-          <input type="text" name="name" placeholder="Name" required="required" style="width: 100%; box-sizing: border-box; background: #FBFAF7; border: 1px solid transparent; border-radius: 10px; padding: 19px 22px; font-family: inherit; font-size: 17px; color: #0B2033; outline: none; transition: border-color 0.18s ease;" style-focus="border-color: #5B3DF5;" />
-          <input type="email" name="email" placeholder="Email" required="required" style="width: 100%; box-sizing: border-box; background: #FBFAF7; border: 1px solid transparent; border-radius: 10px; padding: 19px 22px; font-family: inherit; font-size: 17px; color: #0B2033; outline: none; transition: border-color 0.18s ease;" style-focus="border-color: #5B3DF5;" />
-          <input type="text" name="company" placeholder="Company" style="width: 100%; box-sizing: border-box; background: #FBFAF7; border: 1px solid transparent; border-radius: 10px; padding: 19px 22px; font-family: inherit; font-size: 17px; color: #0B2033; outline: none; transition: border-color 0.18s ease;" style-focus="border-color: #5B3DF5;" />
-          <div style="position: relative; width: 100%;">
-            <select name="service" required="required" style="width: 100%; box-sizing: border-box; background: #FBFAF7; border: 1px solid transparent; border-radius: 10px; padding: 19px 52px 19px 22px; font-family: inherit; font-size: 17px; color: #0B2033; outline: none; appearance: none; cursor: pointer;" style-focus="border-color: #5B3DF5;">
-            <option value="">What do you need?</option>
-            <option value="Free data audit">Free data audit — not sure yet</option>
-            <option value="Data Analysis &amp; Testing">Data Analysis &amp; Testing</option>
-            <option value="Data Extraction / ETL">Data Extraction / ETL</option>
-            <option value="Data Mining &amp; Management">Data Mining &amp; Management</option>
-            <option value="Something else">Something else</option>
-          </select>
-            <svg width="14" height="9" viewBox="0 0 14 9" style="position: absolute; right: 22px; top: 50%; transform: translateY(-50%); pointer-events: none;">
-              <path d="M1 1l6 6 6-6" fill="none" stroke="rgba(11,32,51,0.55)" stroke-width="2" stroke-linecap="round"></path>
-            </svg>
-          </div>
-          <textarea name="message" rows="5" placeholder="What isn't working with your data? (optional)" style="width: 100%; box-sizing: border-box; background: #FBFAF7; border: 1px solid transparent; border-radius: 10px; padding: 19px 22px; font-family: inherit; font-size: 17px; line-height: 1.55; color: #0B2033; outline: none; resize: vertical; transition: border-color 0.18s ease;" style-focus="border-color: #5B3DF5;"></textarea>
-          <button type="submit" style="margin: 14px auto 0; background: #5B3DF5; color: #F4F1EA; font-family: inherit; font-size: 17px; font-weight: 600; padding: 18px 46px; border: 0; border-radius: 999px; cursor: pointer; transition: background 0.18s ease, transform 0.18s ease;" style-hover="background: #6F55F7; transform: translateY(-1px);">{{ submitLabel }}</button>
-          <div style="text-align: center; font-size: 14.5px; color: rgba(244,241,234,0.42);">We'll only use your details to reply.</div>
-        </form>
-      </div>
-
-      <div style="{{ thanksStyle }}">
-        <div style="width: 54px; height: 54px; border-radius: 50%; background: #5B3DF5; display: flex; align-items: center; justify-content: center; font-size: 26px; color: #F4F1EA;">✓</div>
-        <div style="font-size: 27px; font-weight: 700; letter-spacing: -0.02em; color: #F4F1EA;">Thanks — that's with us.</div>
-        <div style="max-width: 42ch; text-align: center; font-size: 17.5px; line-height: 1.6; color: rgba(244,241,234,0.62);">We'll come back to you within five days, usually much sooner. If it's urgent, call <a href="tel:+17868246815" style="color: #5B3DF5;">+1 (786) 824-6815</a>.</div>
-      </div>
-
-      <div style="margin-top: 54px; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 16.5px; color: rgba(244,241,234,0.5);">
-        <span>Rather talk?</span>
-        <a href="tel:+17868246815" style="color: #F4F1EA; font-family: 'IBM Plex Mono', monospace; font-size: 16px; letter-spacing: 0.03em; border-bottom: 1px solid rgba(244,241,234,0.3); padding-bottom: 2px;">+1 (786) 824-6815</a>
-      </div>
-    </div>
-  </section>
-
-  <footer style="border-top: 1px solid rgba(244,241,234,0.10);">
-    <div style="max-width: 1280px; margin: 0 auto; padding: 40px {{ gut }}px; display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap;">
-      <div style="font-size: 14.5px; color: rgba(244,241,234,0.42);">© 2026 Werkstacks Solutions · All rights reserved</div>
-      <div style="display: flex; align-items: center; gap: 30px; flex-wrap: wrap;">
-        <a href="{{ privacyHref }}" style="font-size: 15px; color: rgba(244,241,234,0.6);" style-hover="color: #F4F1EA;">Privacy Policy</a>
-        <a href="{{ termsHref }}" style="font-size: 15px; color: rgba(244,241,234,0.6);" style-hover="color: #F4F1EA;">Terms &amp; Conditions</a>
-        <a href="#contact" style="font-size: 15px; color: rgba(244,241,234,0.6);" style-hover="color: #F4F1EA;">Contact</a>
-      </div>
-    </div>
-  </footer>
-
+:root{--ink:#092c51;--blue:#00649e;--sky:#16add6;--ice:#eaf6fb;--line:#c8dce6;--gray:#3b566d}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:18px/1.53 Arial,Helvetica,sans-serif}
+html{scroll-padding-top:18px}
+a{color:var(--blue);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #e67c0b;outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.04;letter-spacing:-.043em;text-wrap:balance}
+h1{font-size:clamp(48px,5.25vw,90px)}
+h2{font-size:clamp(38px,4.2vw,70px);max-width:23ch}
+h3{font-size:clamp(24px,2.1vw,36px);line-height:1.14}
+p{color:var(--gray);max-width:58ch}
+p+p,h3+p,h2+p{margin-top:16px}
+.wrap{width:min(88%,1410px);margin:auto}
+nav,nav div,.row,.brand,.button,.split,.hero,.team{display:flex;align-items:center}
+nav{justify-content:space-between;min-height:90px;gap:14px}
+nav div{gap:clamp(18px,2.5vw,46px)}
+nav a,.brand{text-decoration:none;color:var(--ink);font-size:16px;font-weight:bold}
+nav a:hover,.brand:hover{color:var(--blue)}
+.brand{font-size:23px;letter-spacing:-1px;gap:8px}
+.brand svg{width:37px}
+.button,button{justify-content:center;gap:22px;border:none;border-radius:3px;cursor:pointer;background:var(--blue);color:white;padding:16px 21px;font:bold 17px/1.3 Arial,sans-serif;text-decoration:none}
+.button:hover,button:hover{color:white;background:#093966}
+.button:after{content:'→';font-weight:400;font-size:23px;line-height:1}
+nav .button{padding:12px 17px;font-size:15px}
+.hero{background:#f2f8fb;min-height:clamp(560px,45vw,785px);align-items:stretch}
+.copy{width:52%;align-self:center;padding:5.7vw 4% 5.7vw max(6%,(100vw - 1410px)/2)}
+.lead{font-size:clamp(19px,1.52vw,25px);line-height:1.48;margin:24px 0 32px;max-width:43ch}
+.tag{color:var(--blue);font:bold 13px/1.45 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;display:flex;align-items:center;gap:12px;margin:0 0 22px}
+.tag:before{content:'';height:3px;width:33px;background:var(--sky);flex:none}
+.row{flex-wrap:wrap;gap:18px 26px;font-size:16px;font-weight:bold}
+.shot{background:linear-gradient(125deg,#d9eff6,#b7dfec);position:relative;overflow:hidden}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.hero figure{width:48%}
+.hero figure:after{content:'';position:absolute;bottom:0;left:0;width:29%;height:10px;background:var(--sky)}
+.drawing{position:absolute;top:7%;left:10%;width:80%;height:86%}
+section{padding:clamp(62px,7vw,118px) 0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:48px}
+.step{border-top:2px solid var(--line);padding-top:18px}
+.step b{display:block;font-size:18px;color:var(--blue);margin-bottom:26px}
+.ice{background:var(--ice)}
+.split{justify-content:space-between;gap:6%}
+.split>div{flex:1;min-width:0}
+.split>figure{width:46%;align-self:stretch;min-height:370px}
+figure figcaption{position:absolute;left:0;bottom:0;padding:7px 12px;font-size:13px;background:#082c50de;color:white}
+.note{font-size:15px}
+ul{padding-left:22px;color:var(--gray)}
+li{margin:8px 0}
+li::marker{color:var(--blue)}
+.card{border-bottom:2px solid var(--line);padding-bottom:22px;display:flex;flex-direction:column}
+.card figure{aspect-ratio:1.56;margin-bottom:24px;display:grid;place-items:center}
+.card figure span{color:var(--blue);font-size:25px;font-weight:bold}
+.card p{margin-bottom:22px}
+.card a{margin-top:auto;font-size:16px;font-weight:bold;align-self:start}
+#example .split{align-items:flex-start}
+#example .report{flex:1.36;background:white;box-shadow:0 12px 32px #123e5b12;border-top:6px solid var(--blue);padding:clamp(18px,3vw,42px)}
+.report small{color:var(--blue);font-weight:bold;letter-spacing:.055em}
+.report h3{margin:12px 0 22px}
+table{width:100%;font-size:16px;text-align:right;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:13px 3px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{font-size:14px}
+.alert{color:#98410a;background:#fff2df}
+.callout{padding:17px 20px;margin-top:20px;border-left:4px solid var(--sky);background:#f2f9fb;font-size:16px}
+label{display:block;font-size:15px;font-weight:bold}
+input,select,textarea{width:100%;min-width:0;border:1px solid #90acbd;background:white;border-radius:2px;padding:13px;font:17px Arial;color:var(--ink);margin:5px 0 15px}
+#units{max-width:210px}
+output{display:block;font-size:clamp(36px,3.8vw,56px);font-weight:bold;letter-spacing:-.045em;line-height:1.25;color:var(--blue)}
+#example label{margin-top:28px}
+#law{background:var(--ink);color:#fff}
+#law p,#law a{color:white}
+#law .tag{color:#88ddf4}
+#law h3{font-size:clamp(32px,3.8vw,52px);color:#88ddf4}
+#law .step{border-color:#517089}
+#law .row{margin-top:32px}
+.team{gap:18px;border-top:1px solid var(--line);padding:18px 0}
+.team strong{font-size:23px;letter-spacing:-.025em}
+.team img,.initials{width:82px;height:82px;border-radius:50%;object-fit:cover;flex:none}
+.initials{display:grid;place-items:center;font-size:29px;font-weight:bold;background:var(--ice);color:var(--blue)}
+details{padding:21px 0;border-top:1px solid var(--line)}
+summary{font-size:21px;font-weight:bold;cursor:pointer}
+details p{margin-top:14px}
+#faq{padding-top:0}
+#faq h2{margin-bottom:31px}
+form{width:49%}
+form .row{gap:0 15px}
+form .row label{min-width:175px;flex:1}
+form button{margin-top:18px}
+footer{padding:35px 0}
+footer .row{justify-content:space-between;margin-bottom:15px}
+footer a{font-size:15px}
+footer p{max-width:100%;font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:1000px){nav div a:not(.button){display:none}.grid{gap:20px}.hero .copy{width:55%}.hero figure{width:45%}.split{gap:4%}.report{padding:20px}table{font-size:14px}}
+@media(max-width:790px){.hero,.split{display:block}.grid{grid-template-columns:1fr;gap:36px}.hero .copy,.split>div,form{width:100%}.copy{padding:50px 6%}.hero figure,.split>figure{width:100%;height:66vw;min-height:240px}.split>*+*{margin-top:34px}.hero{min-height:0}nav{min-height:71px}.brand{font-size:18px;gap:4px}.brand svg{width:27px}nav .button{font-size:14px;padding:10px}.step b{margin-bottom:13px}.grid{margin-top:34px}.button{gap:10px}#example .report{padding:18px 13px}.card figure{aspect-ratio:1.9}.team strong{font-size:21px}}
+@media(max-width:470px){body{font-size:17px}nav .button:after{display:none}nav .button{font-size:13px;padding:10px 9px}nav{gap:5px}h1{font-size:clamp(39px,10.6vw,50px)}th{font-size:12px}table{font-size:13px}th,td{padding:12px 2px}.tag{font-size:11px}.row{gap:15px}.brand{font-size:16px}.brand svg{width:24px}.card figure{aspect-ratio:1.55}}
+@media print{body{font-size:11pt}nav,footer,main>section:not(#example),.hero,#example button,#example a{display:none}#example{padding:0}#example .split{display:block}#example .report{box-shadow:none;padding:15px 0;margin-top:20px}#example h2{font-size:24pt}#example .wrap{width:100%}#example .tag:before{content:'WERKSTACKS';width:auto;height:auto;background:none}#example input{border:0;padding:0}output{font-size:25pt}.report{break-inside:avoid}}
+</style></head>
+<body id="top">
+<nav class="wrap" aria-label="Main"><a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 48 36"><path d="M3 4l10 28L24 9l10 23L45 4" stroke="#00649e" fill="none" stroke-width="6" stroke-linejoin="round"/><path d="M34 32L45 4" stroke="#16add6" stroke-width="6"/></svg>WERKSTACKS</a>
+<div><a href="#services">Services</a><a href="#industries">Industries</a><a href="#example">Sample report</a><a href="#team">Team</a><a href="#contact" class="button">Request a review</a></div></nav>
+<main>
+<div class="hero"><div class="copy">
+<p class="tag">Packaging engineering</p>
+<h1>What does your packaging actually weigh?</h1>
+<p class="lead">We compare supplier specifications with sample weights, component by component, so your team can resolve discrepancies before reporting under California SB 54.</p>
+<div class="row"><a class="button" href="#example">See a sample report</a><a href="#services">How we check</a></div>
 </div>
-</x-dc>
-<script type="text/x-dc" data-dc-script>
-class Component extends DCLogic {
-  state = { scrolled: false, open: -1, faqOpen: -1, sending: false, sent: false, vw: typeof window !== 'undefined' ? window.innerWidth : 1440, menu: false, heights: {} };
-  panels = {};
-
-  measurePanels = () => {
-    const h = {};
-    let changed = false;
-    document.querySelectorAll('[data-svc-panel]').forEach((el) => {
-      const i = parseInt(el.getAttribute('data-svc-panel'), 10) - 1;
-      h[i] = el.scrollHeight;
-      if (this.state.heights[i] !== h[i]) changed = true;
-    });
-    document.querySelectorAll('[data-faq-panel]').forEach((el) => {
-      const k = 'f' + el.getAttribute('data-faq-panel');
-      h[k] = el.scrollHeight;
-      if (this.state.heights[k] !== h[k]) changed = true;
-    });
-    if (changed) this.setState({ heights: h });
-  };
-
-
-
-  PLACEHOLDERS = [
-    { category: 'AI & Technology', headline: 'Headline goes here — paste it from your brief', teaser: 'Two or three sentences of your own commentary on what happened and what it means for operations and finance teams. See NEWS.md for the format.', sources: 'Sources credited here' },
-    { category: 'Data & Analytics', headline: 'Second topic headline', teaser: 'Your take on the second topic. Written in your words, with the outlet credited underneath rather than quoted.', sources: 'Sources credited here' },
-    { category: 'AI & Technology', headline: 'Third topic headline', teaser: 'The third of five topics from the weekly brief. The remaining two live on the archive page.', sources: 'Sources credited here' },
-  ];
-
-  FAQS = [
-    {
-      q: 'How does working with you actually work?',
-      a: 'A predictable path from first call to final delivery. We start with a discovery call to understand the problem, then run a free data audit where we map what you already have. You get a scoped proposal with a fixed plan, and once it is approved we build, with check-ins as it takes shape. At handover you receive documentation so your team can run it. Clear steps, clear communication, no surprises in between.',
-    },
-    {
-      q: 'What does it cost?',
-      a: 'We work hourly, and the rate ranges from $40 to $120 per hour depending on scope and the expertise the work needs. Every company has different needs, so we scope it together on the first call. You will know exactly what you are paying for before anything starts.',
-    },
-    {
-      q: 'Is the free data audit really free?',
-      a: 'Yes, free and non-binding. We look at your data, tell you what is fixable and what it would take, and you decide whether to go further. No obligation either way.',
-    },
-    {
-      q: 'What is your expertise?',
-      a: 'Data preparation and structuring, KPI and process analysis, dashboards in Power BI and Excel, Excel/VBA and Python automation, SQL and data modelling, and management reporting with concrete recommendations. We work across e-commerce, startups, professional services, manufacturing and established operations.',
-    },
-    {
-      q: 'Can you show past work?',
-      a: 'Two representative data analytics projects at a global automotive manufacturer: a headcount planning tool built in VBA and Power BI, and an analysis of group milling and cap change performance with Power BI reporting on top. We also delivered a software development project for a European insurer. On a call we walk you through how we approached each one.',
-    },
-    {
-      q: 'Is our data safe?',
-      a: 'We sign your NDA before any data is shared. Where possible we work on anonymized or sample data, and wherever your setup allows the data stays in your environment. We work inside your tools rather than moving anything somewhere else.',
-    },
-    {
-      q: 'How quickly will you respond?',
-      a: 'Within five days at the latest, usually much sooner. If you add some context about your situation to your first message, we can be far more useful on the first call.',
-    },
-    {
-      q: 'Where do you work?',
-      a: 'Mainly across the United States, and also in Germany and the rest of Europe. Remote by default, across both time zones, and we work in English and German.',
-    },
-    {
-      q: 'Is there a minimum project size?',
-      a: 'No. We deliberately start small: one report or one dashboard that proves the value, then expand from there once you can see what it does for you.',
-    },
-    {
-      q: 'Can you work with the dashboards we already have?',
-      a: 'Yes. Often the fastest win is fixing and automating what exists rather than rebuilding it. We review what you have, keep what works, and repair the structure underneath it.',
-    },
-  ];
-
-  SERVICES = [
-    {
-      title: 'Data Analysis & Testing',
-      desc: 'We define the KPIs that actually reflect how your business runs, then track them so trends and variances surface before they become problems.',
-      items: ['KPI definition and tracking', 'Trend and variance analysis', 'Power BI and Excel dashboards'],
-    },
-    {
-      title: 'Data Extraction / ETL',
-      desc: 'Your numbers live in different tools and none of them agree. We pull them together, clean them, and make the pipeline repeat itself on schedule.',
-      items: ['Multi-source data extraction', 'Data cleaning and validation', 'Excel/VBA and Python automation'],
-    },
-    {
-      title: 'Data Mining & Management',
-      desc: 'Structure underneath the reporting: one data model everyone works from, documented, with quality standards that hold as you grow.',
-      items: ['Database structuring and SQL queries', 'Pattern and root-cause analysis', 'Central data models and documentation'],
-    },
-  ];
-  componentDidMount() {
-    this.onScroll = () => {
-      const s = window.scrollY > 40;
-      if (s !== this.state.scrolled) this.setState({ scrolled: s });
-    };
-    window.addEventListener('scroll', this.onScroll, { passive: true });
-    this.onScroll();
-
-    this.onResize = () => {
-      if (window.innerWidth !== this.state.vw) this.setState({ vw: window.innerWidth });
-      this.measurePanels();
-    };
-    window.addEventListener('resize', this.onResize);
-    this.measurePanels();
-    this.raf = requestAnimationFrame(this.measurePanels);
-
-    fetch('news.json')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => {
-        const b = d && (d.brief || d);
-        if (b && (b.weeks || b.items)) this.setState({ brief: b });
-      })
-      .catch(() => {});
-  }
-  componentDidUpdate() {
-    this.measurePanels();
-    if (typeof document !== 'undefined') {
-      document.body.style.overflow = this.state.menu ? 'hidden' : '';
-    }
-  }
-  navTo = (hash) => (e) => {
-    if (e) { e.preventDefault(); e.stopPropagation(); }
-    const jump = () => {
-      const el = document.querySelector(hash);
-      if (!el) return;
-      const top = el.getBoundingClientRect().top + window.pageYOffset - 78;
-      try { window.scrollTo({ top: top, behavior: 'smooth' }); }
-      catch (err) { window.scrollTo(0, top); }
-    };
-    if (this.state.menu) {
-      document.body.style.overflow = '';
-      this.setState({ menu: false }, () => requestAnimationFrame(jump));
-    } else jump();
-  }
-  componentWillUnmount() {
-    window.removeEventListener('scroll', this.onScroll);
-    window.removeEventListener('resize', this.onResize);
-    cancelAnimationFrame(this.raf);
-  }
-  renderVals() {
-    const s = this.state.scrolled;
-    const vw = this.state.vw;
-    const narrow = vw < 900;
-    const mobile = vw < 720;
-    const brief = this.state.brief || {};
-    const weeks = Array.isArray(brief.weeks) && brief.weeks.length
-      ? brief.weeks
-      : (Array.isArray(brief.items) && brief.items.length ? [{ week: brief.week, items: brief.items }] : []);
-    const fed = [];
-    weeks.forEach((w) => (Array.isArray(w.items) ? w.items : []).forEach((it) => fed.push({ ...it, week: w.week })));
-    const empty = fed.length === 0;
-    const items = (empty ? this.PLACEHOLDERS : fed).slice(0, 3);
-    const dcMode = typeof window !== 'undefined' && /\.dc\.html/.test(window.location.pathname);
-    const newsPage = dcMode ? 'Werkstacks News Archive.dc.html' : 'news.html';
-    const privacyHref = dcMode ? 'Werkstacks Privacy Policy.dc.html' : 'privacy.html';
-    const termsHref = dcMode ? 'Werkstacks Terms.dc.html' : 'terms.html';
-    const slug = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 52);
-    // ChatGPT keeps emitting HTML entities; decode them rather than trip on them
-    const txt = (s) => String(s == null ? '' : s)
-      .replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ')
-      .replace(/&quot;/g, '"').replace(/&#39;/g, "'")
-      .replace(/&lt;/g, '<').replace(/&gt;/g, '>');
-    return {
-      navBg: s ? 1 : 0,
-      navH: s ? 68 : 92,
-      markScale: s ? 'scale(0.86)' : 'scale(1)',
-      promoH: s ? 0 : 48,
-      promoOpacity: s ? 0 : 1,
-      gut: mobile ? 24 : 48,
-      navDisplay: narrow ? 'none' : 'flex',
-      burgerDisplay: narrow ? 'flex' : 'none',
-      menuDisplay: narrow && this.state.menu ? 'flex' : 'none',
-      promoAsideDisplay: mobile ? 'none' : 'flex',
-      promoStaticDisplay: mobile ? 'none' : 'inline',
-      promoMarqueeDisplay: mobile ? 'flex' : 'none',
-      bookItDisplay: vw < 1100 ? 'none' : 'inline',
-      toggleMenu: () => this.setState({ menu: !this.state.menu }),
-      closeMenu: () => this.setState({ menu: false }),
-      goServices: this.navTo('#services'),
-      goFaq: this.navTo('#faq'),
-      goNews: this.navTo('#news'),
-      goContact: this.navTo('#contact'),
-      secCols: narrow ? '1fr' : '1fr 1.06fr',
-      secGap: narrow ? 56 : 96,
-      secPad: mobile ? '96px 24px 104px' : '132px 48px 148px',
-      leftPos: narrow ? 'static' : 'sticky',
-      faqPad: mobile ? '96px 24px 104px' : '140px 48px 150px',
-      newsPad: mobile ? '96px 24px 104px' : '132px 48px 150px',
-      contactPad: mobile ? '96px 24px 104px' : '140px 48px 150px',
-      submitLabel: this.state.sending ? 'Sending…' : 'Send',
-      formWrapStyle: { display: this.state.sent ? 'none' : 'block' },
-      thanksStyle: {
-        display: this.state.sent ? 'flex' : 'none',
-        flexDirection: 'column', alignItems: 'center', gap: 20,
-        marginTop: 56, padding: '54px 34px',
-        background: 'rgba(244,241,234,0.04)',
-        border: '1px solid rgba(244,241,234,0.12)',
-        borderRadius: 14, textAlign: 'center',
-      },
-      onSubmit: (e) => {
-        e.preventDefault();
-        const form = e.target;
-        this.setState({ sending: true });
-        fetch(form.action, {
-          method: 'POST',
-          body: new FormData(form),
-          headers: { Accept: 'application/json' },
-        })
-          .then(() => this.setState({ sent: true, sending: false }))
-          .catch(() => this.setState({ sent: true, sending: false }));
-      },
-      newsCols: narrow ? '1fr' : 'repeat(3, 1fr)',
-      newsGap: narrow ? 48 : 44,
-      briefWeek: brief.week || 'Week 34 · 2026',
-      newsPageHref: newsPage,
-      privacyHref,
-      termsHref,
-      news: items.map((it, i) => {
-        const imgs = Array.isArray(it.images) ? it.images.filter(Boolean) : (it.image ? [it.image] : []);
-        const id = it.id || slug(it.headline) || 'topic-' + i;
-        return {
-          category: txt(it.category),
-          headline: txt(it.headline),
-          teaser: txt(it.teaser),
-          sources: txt(it.sources),
-          week: txt(it.week || brief.week || 'Week 34 · 2026'),
-          href: newsPage + '#' + id,
-          imageStyle: imgs[0] ? {
-            position: 'absolute', inset: 0,
-            backgroundImage: 'url("' + imgs[0] + '")',
-            backgroundSize: 'cover', backgroundPosition: 'center',
-          } : { display: 'none' },
-          hasImage: imgs.length > 0,
-          noImage: imgs.length === 0,
-          slotId: 'news-slot-' + i,
-          slotHint: 'Drop image ' + (i + 1),
-          headlineColor: empty ? 'rgba(244,241,234,0.42)' : '#F4F1EA',
-          teaserColor: empty ? 'rgba(244,241,234,0.3)' : 'rgba(244,241,234,0.66)',
-          cardStyle: {
-            display: 'flex', flexDirection: 'column', minWidth: 0, color: 'inherit',
-            paddingRight: narrow ? 0 : 28,
-            borderRight: !narrow && i < items.length - 1 ? '1px solid rgba(244,241,234,0.12)' : 'none',
-          },
-          tagStyle: {
-            fontFamily: "'IBM Plex Mono', monospace", fontSize: 11.5, letterSpacing: '0.14em',
-            textTransform: 'uppercase', color: '#5B3DF5',
-            border: '1px solid rgba(91,61,245,0.4)', borderRadius: 3, padding: '4px 9px',
-          },
-        };
-      }),
-      faqs: this.FAQS.map((qa, i) => {
-        const isOpen = this.state.faqOpen === i;
-        return {
-          q: qa.q,
-          a: qa.a,
-          idx: i,
-          iconStyle: {
-            fontSize: 30, fontWeight: 300, lineHeight: 1, flexShrink: 0,
-            color: isOpen ? '#5B3DF5' : 'rgba(11,32,51,0.5)',
-            transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)',
-            transition: 'transform 0.26s ease, color 0.2s ease',
-          },
-          panelStyle: {
-            maxHeight: isOpen ? (this.state.heights['f' + i] || 400) : 0,
-            opacity: isOpen ? 1 : 0,
-            overflow: 'hidden',
-            transition: 'max-height 0.32s ease, opacity 0.28s ease',
-          },
-          toggle: () => this.setState((s) => ({ faqOpen: s.faqOpen === i ? -1 : i })),
-        };
-      }),
-      services: this.SERVICES.map((sv, i) => ({
-        ...sv,
-        num: '0' + (i + 1),
-        sign: this.state.open === i ? '–' : '+',
-        panelStyle: {
-          maxHeight: this.state.open === i ? (this.state.heights[i] || 700) : 0,
-          opacity: this.state.open === i ? 1 : 0,
-          overflow: 'hidden',
-          transition: 'max-height 0.32s ease, opacity 0.28s ease',
-        },
-        signStyle: {
-          width: 38, height: 38, borderRadius: '50%',
-          background: this.state.open === i ? '#5B3DF5' : 'rgba(11,32,51,0.06)',
-          color: this.state.open === i ? '#F4F1EA' : '#0B2033',
-          display: 'flex', alignItems: 'center', justifyContent: 'center',
-          flexShrink: 0, fontSize: 22, fontWeight: 500, lineHeight: 1,
-          transition: 'background 0.2s ease, color 0.2s ease',
-        },
-        toggle: () => this.setState((s) => ({ open: s.open === i ? -1 : i })),
-      })),
-    };
-  }
+<figure class="shot">
+<svg class="drawing" viewBox="0 0 430 470" role="img" aria-label="Illustrative bottle and separate cap with sample weights"><g fill="#f3fbff" stroke="#116398" stroke-width="2.5"><rect x="143" y="52" width="104" height="55" rx="8"/><path d="M151 144h88v33q0 12 27 23t28 44v156q0 22-23 22H119q-23 0-23-22V244q0-30 28-44t27-23Z"/><path d="M146 153l98-4m-98 14 98-4M108 244v147M155 60v40m10-40v40m10-40v40m10-40v40m10-40v40m10-40v40m10-40v40m10-40v40m10-40v40M226 81h82M261 308h61"/></g><g fill="#092c51" font-size="21" font-family="Arial" font-weight="bold"><text x="314" y="88">3.4 g</text><text x="330" y="315">24.0 g</text></g></svg>
+<img src="https://images.unsplash.com/photo-1745420052527-a75fcc6aba58?auto=format&amp;fit=crop&amp;w=1600&amp;q=86" alt="Bottles on an automated filling line" fetchpriority="high" onerror="this.hidden=true">
+</figure></div>
+<section id="services"><div class="wrap">
+<p class="tag">How we work</p><h2>From one product sample to a traceable record.</h2>
+<div class="grid">
+<article class="step"><b>01 / Map</b><h3>List every component.</h3><p>We start with a product list, supplier drawings and revision dates. Each bottle, cap, label and insert gets its own entry, with a link to the source.</p></article>
+<article class="step"><b>02 / Measure</b><h3>Check the weight.</h3><p>Your site or an agreed testing partner weighs the separated parts. We review the scale record, sample count, unit of measure and photos against the supplier’s numbers.</p></article>
+<article class="step"><b>03 / Resolve</b><h3>Close the gaps.</h3><p>We flag mismatches, request corrected specifications and record who approved each change. Unresolved items stay visible in your handover file.</p></article>
+</div></div></section>
+<section class="ice"><div class="wrap split">
+<figure class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1631556764629-b51c3ae40d18?auto=format&amp;fit=crop&amp;w=1200&amp;q=83" alt="Laboratory technician operating equipment" onerror="this.parentElement.hidden=true"><figcaption>Illustrative lab photo · National Cancer Institute</figcaption></figure>
+<div><p class="tag">Scope of service</p><h2>Start with up to 20 products.</h2>
+<p>Choose one product family and one reporting period. We agree on the samples, evidence and price before work begins.</p>
+<ul><li>Component register in Excel with material, weight and source</li><li>Discrepancy report with questions for your suppliers</li><li>Review meeting and a record of approved corrections</li></ul>
+<p>For changing product lines, we can review new items and supplier revisions every month.</p><p><a href="#contact">Discuss a pilot →</a></p></div></div></section>
+<section id="industries"><div class="wrap"><p class="tag">Industries</p><h2>Which packaging do you need to check?</h2><div class="grid"><article class="card"><figure class="shot"><span aria-hidden="true">Food &amp; beverage</span><img loading="lazy" src="https://images.unsplash.com/photo-1745420052527-a75fcc6aba58?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Bottles on a beverage line" onerror="this.hidden=true"></figure><h3>Food &amp; beverage</h3><p>A new cap can change the total plastic weight without changing the bottle drawing. We check the closure revision against each fill size.</p><a href="#contact" data-sector="Food &amp; beverage">Discuss food &amp; beverage →</a></article>
+<article class="card"><figure class="shot"><span aria-hidden="true">Beauty &amp; personal care</span><img loading="lazy" src="https://images.unsplash.com/photo-1741896135705-9dfb73461085?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Skincare bottles and containers" onerror="this.hidden=true"></figure><h3>Beauty &amp; personal care</h3><p>A pump may combine several materials. We request the supplier breakdown and flag any missing plastic weights before totals are calculated.</p><a href="#contact" data-sector="Beauty &amp; personal care">Discuss beauty &amp; personal care →</a></article>
+<article class="card"><figure class="shot"><span aria-hidden="true">Fresh produce</span><img loading="lazy" src="https://images.unsplash.com/photo-1785420560814-031cb71ce489?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Berries in retail containers" onerror="this.hidden=true"></figure><h3>Fresh produce</h3><p>Berry trays can vary by grower and season. We tie each tray and film combination to its pack size and supplier.</p><a href="#contact" data-sector="Fresh produce">Discuss fresh produce →</a></article></div></div></section>
+<section class="ice" id="example"><div class="wrap split"><div><p class="tag">Illustrative case study</p><h2>A different cap on the same bottle.</h2><p>A fictitious shampoo brand changes its cap supplier. Its spreadsheet still shows 3.0 g per cap. Five sample caps average 3.4 g. What would that difference mean across the order?</p>
+<label for="units">Bottles in the affected order</label><input id="units" type="number" min="1" max="1000000000" step="1" value="50000" required>
+<output for="units" id="impact">+20 kg</output><p class="note" id="explanation">Potential extra plastic if every bottle uses one revised cap.</p>
+<p class="note">Fictional figures for two plastic parts only. A single sample lot cannot establish the weight of all shipments.</p></div>
+<div class="report">
+<small>WERKSTACKS &nbsp; / &nbsp; SAMPLE REPORT 01</small>
+<h3>Shampoo bottle, 250 mL</h3><p class="note">Example lot A17 · Drawing B · 5 samples per part</p>
+<table aria-label="Sample weight comparison in grams per piece"><thead><tr><th>Part</th><th>Spec (g)</th><th>Mean (g)</th><th>Delta (g)</th></tr></thead>
+<tbody><tr><td>PET bottle</td><td>24.0</td><td>24.0</td><td>0.0</td></tr><tr class="alert"><td>PP cap</td><td>3.0</td><td>3.4</td><td>+0.4</td></tr><tr><th>Total</th><th>27.0</th><th>27.4</th><th>+0.4</th></tr></tbody></table>
+<p class="note">Cap readings in grams — 3.3, 3.4, 3.4, 3.4, 3.5</p>
+<div class="callout"><strong>Open item for procurement</strong><p>Obtain the revised cap specification and first affected lot. Confirm the change date with receiving before updating the register.</p></div>
+<p class="row"><button id="print" type="button">Print or save PDF</button><a id="download" href="data:text/csv,Part%2CSpecification_g%2CMean_g%0APET%20bottle%2C24.0%2C24.0%0APP%20cap%2C3.0%2C3.4" download="Werkstacks-example.csv">Download CSV</a></p>
+</div></div></section>
+<section id="law"><div class="wrap"><p class="tag">California SB 54</p><h2>What changed for packaging teams?</h2><p class="lead">California’s permanent SB 54 regulations took effect on May 1, 2026. Producers reporting plastic source reduction need the weight and number of covered plastic components.</p>
+<div class="grid"><article class="step"><h3>2023</h3><p>The state uses 2023 as its baseline. Keep the product version and supplier record that apply to the reporting period.</p></article><article class="step"><h3>25% by 2032</h3><p>The program’s collective reduction target applies to covered single-use plastics by weight and component count. Individual brands can have different contributions.</p></article><article class="step"><h3>Your review</h3><p>We prepare the data and flag outstanding questions. Your team determines applicability, approves classifications and submits the final report.</p></article></div>
+<div class="row"><a href="https://www2.calrecycle.ca.gov/PublicNotices/Details/7127">CalRecycle approval notice ↗</a><a href="https://calrecycle.ca.gov/packaging/packaging-epr/sourcereduction/">Source reduction guidance ↗</a><a href="https://calrecycle.ca.gov/packaging/packaging-epr/producerguidance/">Producer guidance ↗</a></div>
+</div></section>
+<section id="team"><div class="wrap split"><div><p class="tag">Your engineering team</p><h2>Who checks the numbers?</h2><p>Dennis brings experience from automotive production launches, where the supplier drawing, the installed part and the inspection record all need to agree. We apply the same discipline to packaging.</p></div>
+<div>
+<div class="team"><img src="assets/founder.jpg" width="82" height="82" alt="Dennis Ramalingam"><div><strong>Dennis Ramalingam</strong><p>Production Engineer</p></div></div>
+<div class="team"><span class="initials" aria-hidden="true">K</span><div><strong>Kajan</strong><p>Energy Management Engineer</p></div></div>
+<div class="team"><span class="initials" aria-hidden="true">H</span><div><strong>Hussein</strong><p>Industrial Engineer</p></div></div>
+</div></div></section>
+<section class="wrap" id="faq"><p class="tag">Before you start</p><h2>Common questions</h2>
+<details><summary>What if my supplier only provides a total pack weight?</summary><p>We mark the missing component weights, request a breakdown and agree on a sampling plan if needed. Unknown weights stay open until supported by evidence.</p></details>
+<details><summary>Do you provide laboratory certification or legal advice?</summary><p>No. Our service is an engineering review of data and records. If accredited testing is needed, we agree on the laboratory, scope and additional costs with you first.</p></details>
+<details><summary>How do we share sensitive records?</summary><p>Start with a description of the product family. We agree on confidentiality and a transfer method before exchanging drawings, sample records or supplier files.</p></details>
+<details><summary>Is a monthly contract required?</summary><p>No. A pilot is a stand-alone project. Monthly checks suit teams with frequent changes in materials, products or suppliers.</p></details></section>
+<section id="contact" class="ice"><div class="wrap split"><div><p class="tag">Contact</p><h2>Which part needs a closer look?</h2><p>Tell us the product family and approximate number of items. We’ll reply with the records we need and a proposed scope.</p><p>Please keep confidential information out of this form.</p><p><a href="mailto:dennis@werkstacks.com">dennis@werkstacks.com</a></p></div>
+<form action="https://formspree.io/f/xzepwygb" method="post">
+<input type="hidden" name="_subject" value="WERKSTACKS packaging review inquiry">
+<div class="row"><label>Name<input name="name" autocomplete="name" required maxlength="100"></label><label>Company<input name="company" required autocomplete="organization" maxlength="160"></label></div>
+<label>Work email<input type="email" name="email" autocomplete="email" required maxlength="200"></label>
+<label>Industry<select id="industry" name="industry" required><option value="">Select an industry</option><option>Food &amp; beverage</option><option>Beauty &amp; personal care</option><option>Fresh produce</option><option>Other</option></select></label>
+<label>Service<select name="service"><option>Initial product review</option><option>Monthly change review</option><option>Supplier data follow-up</option></select></label>
+<label>What would you like to check?<textarea name="message" rows="3" maxlength="1800" required placeholder="For example, 12 SKUs with new pump suppliers"></textarea></label>
+<p class="note">We use your details to respond to this inquiry. <a href="privacy.html">Privacy policy</a></p>
+<button type="submit">Request a review →</button></form></div></section>
+</main><footer class="wrap"><div class="row"><strong>© 2026 WERKSTACKS SOLUTIONS</strong><a id="news" href="news.html">Brief archive</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#top">Back to top ↑</a></div>
+<p>Illustrative photography on Unsplash by <a href="https://unsplash.com/photos/bottles-being-filled-on-an-automated-production-line-GiuvVfcNFzY">Mina Rad</a>, <a href="https://unsplash.com/photos/a-woman-in-white-lab-coat-and-gloves-working-on-a-machine-AnO1h192QBE">National Cancer Institute</a>, <a href="https://unsplash.com/photos/bottles-of-skincare-products-are-displayed-0U4IyX7Zwhg">Maria Lupan</a> and <a href="https://unsplash.com/photos/a-market-stall-displays-many-fresh-berries-in-plastic-containers-r7GwRNB0hyg">Anjith Paul</a>. These examples show independent facilities and products.</p></footer>
+<script>
+document.querySelectorAll('[data-sector]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('industry').value=a.dataset.sector}))
+const units=document.getElementById('units'), impact=document.getElementById('impact'), dl=document.getElementById('download')
+function recalc(){
+ const ok=units.validity.valid, n=units.valueAsNumber
+ dl.hidden=!ok
+ document.getElementById('print').disabled=!ok
+ document.getElementById('explanation').hidden=!ok
+ impact.textContent=ok?'+'+(n*4/10000).toLocaleString('en-US',{maximumFractionDigits:4})+' kg':'Enter 1 to 1,000,000,000 whole bottles.'
+ if(ok)dl.href='data:text/csv;charset=utf-8,'+encodeURIComponent('Example,Lot,Part,Spec_g,Mean_g,Delta_g,Units,Potential_delta_kg,Status\r\nFictional,A17,PET bottle,24.0,24.0,0,'+n+',0,Matched\r\nFictional,A17,PP cap,3.0,3.4,0.4,'+n+','+(n*4/10000)+',Pending supplier evidence\r\n')
 }
-</script>
-</body>
-</html>
+units.addEventListener('input',recalc);recalc()
+document.getElementById('print').onclick=()=>window.print()
+</script></body></html>
