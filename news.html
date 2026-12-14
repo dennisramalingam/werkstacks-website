@@ -20,7 +20,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0B2033">
+<meta name="theme-color" content="#F5FAFC">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,27 +51,27 @@
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
   html { scroll-behavior: smooth; }
-  body { margin: 0; background: #0B2033; font-family: 'Outfit', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
-  a { color: #5B3DF5; text-decoration: none; }
-  a:hover { color: #7A5AE0; }
+  body { margin: 0; background: #F5FAFC; font-family: 'Outfit', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: #00649E; text-decoration: none; }
+  a:hover { color: #004F79; }
 </style>
 </helmet>
-<div style="min-height: 100vh; background: #0B2033; display: flex; flex-direction: column;">
+<div style="min-height: 100vh; background: #F5FAFC; display: flex; flex-direction: column;">
 
-  <header style="border-bottom: 1px solid rgba(244,241,234,0.10);">
+  <header style="border-bottom: 1px solid rgba(9,44,81,0.10);">
     <div style="max-width: 1180px; margin: 0 auto; padding: 26px 40px; display: flex; align-items: center; justify-content: space-between; gap: 32px;">
       <a href="{{ homeHref }}" style="display: flex; flex-direction: column; gap: 3px;">
-        <span style="font-size: 22px; font-weight: 800; letter-spacing: -0.01em; color: #F4F1EA; line-height: 1;">WERKSTACKS</span>
-        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 8px; letter-spacing: 0.44em; color: rgba(244,241,234,0.55); line-height: 1;">SOLUTIONS</span>
+        <span style="font-size: 22px; font-weight: 800; letter-spacing: -0.01em; color: #092C51; line-height: 1;">WERKSTACKS</span>
+        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 8px; letter-spacing: 0.44em; color: rgba(9,44,81,0.84); line-height: 1;">SOLUTIONS</span>
       </a>
-      <a href="{{ homeHref }}" style="font-size: 16px; font-weight: 500; color: rgba(244,241,234,0.75);">← Back to homepage</a>
+      <a href="{{ homeHref }}" style="font-size: 16px; font-weight: 500; color: rgba(9,44,81,0.84);">← Back to homepage</a>
     </div>
   </header>
 
   <main style="flex: 1; width: 100%; max-width: 1180px; margin: 0 auto; padding: {{ pad }}; box-sizing: border-box;">
 
-    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; letter-spacing: 0.2em; color: #5B3DF5;">THE WERKSTACKS BRIEF</div>
-    <h1 style="margin: 20px 0 0; font-size: clamp(38px, 5.4vw, 62px); line-height: 1.03; font-weight: 700; letter-spacing: -0.035em; color: #F4F1EA;">What we're watching</h1>
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; letter-spacing: 0.2em; color: #00649E;">THE WERKSTACKS BRIEF</div>
+    <h1 style="margin: 20px 0 0; font-size: clamp(38px, 5.4vw, 62px); line-height: 1.03; font-weight: 700; letter-spacing: -0.035em; color: #092C51;">What we're watching</h1>
 
     <div style="margin-top: 44px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
       <sc-for list="{{ filters }}" as="f" hint-placeholder-count="3">
@@ -85,14 +85,14 @@
           <div style="{{ c.pictureStyle }}"></div>
           <div style="{{ c.innerStyle }}">
             <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
-              <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #5B3DF5; border: 1px solid rgba(91,61,245,0.35); border-radius: 3px; padding: 4px 9px;">{{ c.category }}</span>
+              <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #00649E; border: 1px solid rgba(0,100,158,0.35); border-radius: 3px; padding: 4px 9px;">{{ c.category }}</span>
               <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: rgba(11,32,51,0.45);">{{ c.week }}</span>
             </div>
-            <h2 style="margin: 18px 0 0; font-size: {{ c.titleSize }}; line-height: 1.16; font-weight: 700; letter-spacing: -0.025em; color: #0B2033; text-wrap: pretty;">{{ c.headline }}</h2>
+            <h2 style="margin: 18px 0 0; font-size: {{ c.titleSize }}; line-height: 1.16; font-weight: 700; letter-spacing: -0.025em; color: #F5FAFC; text-wrap: pretty;">{{ c.headline }}</h2>
             <p style="{{ c.bodyStyle }}">{{ c.body }}</p>
             <div style="margin-top: auto; padding-top: 24px; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;">
               <span style="font-size: 13.5px; color: rgba(11,32,51,0.45);">{{ c.sources }}</span>
-              <button type="button" onClick="{{ c.toggle }}" style="background: none; border: 0; padding: 0; font-family: inherit; font-size: 15.5px; font-weight: 600; color: #5B3DF5; cursor: pointer;">{{ c.toggleLabel }}</button>
+              <button type="button" onClick="{{ c.toggle }}" style="background: none; border: 0; padding: 0; font-family: inherit; font-size: 15.5px; font-weight: 600; color: #00649E; cursor: pointer;">{{ c.toggleLabel }}</button>
             </div>
           </div>
         </article>
@@ -100,22 +100,22 @@
     </div>
 
     <div style="display: {{ moreDisplay }}; justify-content: center; margin-top: 46px;">
-      <button type="button" onClick="{{ showMore }}" style="background: none; border: 1px solid rgba(244,241,234,0.28); color: #F4F1EA; font-family: inherit; font-size: 16px; font-weight: 600; padding: 15px 32px; border-radius: 999px; cursor: pointer;">Show older briefs</button>
+      <button type="button" onClick="{{ showMore }}" style="background: none; border: 1px solid rgba(9,44,81,0.28); color: #092C51; font-family: inherit; font-size: 16px; font-weight: 600; padding: 15px 32px; border-radius: 999px; cursor: pointer;">Show older briefs</button>
     </div>
 
-    <div style="display: {{ emptyDisplay }}; margin-top: 20px; font-size: 17px; color: rgba(244,241,234,0.5);">Nothing filed under this category yet.</div>
+    <div style="display: {{ emptyDisplay }}; margin-top: 20px; font-size: 17px; color: rgba(9,44,81,0.84);">Nothing filed under this category yet.</div>
 
-    <div style="margin-top: 96px; padding-top: 34px; border-top: 1px solid rgba(244,241,234,0.12); display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
-      <span style="font-size: 17px; color: rgba(244,241,234,0.6);">Want this applied to your own numbers?</span>
-      <a href="{{ contactHref }}" style="background: #5B3DF5; color: #F4F1EA; font-size: 16px; font-weight: 600; padding: 14px 28px; border-radius: 999px;">Book a free data audit</a>
+    <div style="margin-top: 96px; padding-top: 34px; border-top: 1px solid rgba(9,44,81,0.12); display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
+      <span style="font-size: 17px; color: rgba(9,44,81,0.84);">Want this applied to your own numbers?</span>
+      <a href="{{ contactHref }}" style="background: #00649E; color: white; font-size: 16px; font-weight: 600; padding: 14px 28px; border-radius: 999px;">Request a packaging review</a>
     </div>
 
   </main>
 
-  <footer style="border-top: 1px solid rgba(244,241,234,0.10);">
-    <div style="max-width: 1180px; margin: 0 auto; padding: 34px 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; font-size: 14.5px; color: rgba(244,241,234,0.42);">
+  <footer style="border-top: 1px solid rgba(9,44,81,0.10);">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 34px 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; font-size: 14.5px; color: rgba(9,44,81,0.84);">
       <span>© 2026 Werkstacks Solutions</span>
-      <a href="{{ homeHref }}" style="color: rgba(244,241,234,0.6);">werkstacks.com</a>
+      <a href="{{ homeHref }}" style="color: rgba(9,44,81,0.84);">werkstacks.com</a>
     </div>
   </footer>
 
@@ -218,9 +218,9 @@ class Component extends DCLogic {
       label,
       pick: () => this.setState({ filter: key, open: null }),
       style: {
-        background: filter === key ? '#5B3DF5' : 'transparent',
-        color: filter === key ? '#F4F1EA' : 'rgba(244,241,234,0.66)',
-        border: '1px solid ' + (filter === key ? '#5B3DF5' : 'rgba(244,241,234,0.22)'),
+        background: filter === key ? '#00649E' : 'transparent',
+        color: filter === key ? '#FFFFFF' : 'rgba(9,44,81,0.84)',
+        border: '1px solid ' + (filter === key ? '#00649E' : 'rgba(9,44,81,0.22)'),
         borderRadius: 999, padding: '10px 22px', fontFamily: 'inherit', fontSize: 15,
         fontWeight: 600, cursor: 'pointer', transition: 'background 0.18s ease, color 0.18s ease',
       },
